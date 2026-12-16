@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" font-family="Helvetica,Arial,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif"><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#111"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><text x="32" y="65" text-anchor="end" font-size="15" fill="#111" font-weight="bold" font-style="italic">A</text>
+<text x="32" y="125" text-anchor="end" font-size="15" fill="#111" font-weight="bold" font-style="italic">B</text>
+<polyline points="40,60 280,60" fill="none" stroke="#111" stroke-width="1.6"  />
+<polyline points="40,120 280,120" fill="none" stroke="#111" stroke-width="1.6"  />
+<circle cx="100" cy="60" r="3.5" fill="#111"/>
+<polyline points="100,60 100,169 180,169" fill="none" stroke="#111" stroke-width="1.6"  />
+<circle cx="130" cy="120" r="3.5" fill="#111"/>
+<polyline points="130,120 130,191 180,191" fill="none" stroke="#111" stroke-width="1.6"  />
+<path d="M180,158.0h12q30,2 44,22.0q-14,20.0 -44,22.0h-12q14,-22.0 0,-44z" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<path d="M173,158.0q14,22.0 0,44" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="236,180 280,180" fill="none" stroke="#111" stroke-width="1.6"  />
+<circle cx="80" cy="60" r="3.5" fill="#111"/>
+<polyline points="80,60 80,240 180,240" fill="none" stroke="#111" stroke-width="1.6"  />
+<path d="M180,226L208,240L180,254z" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<circle cx="212.5" cy="240" r="4.5" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<polyline points="217,240 280,240" fill="none" stroke="#111" stroke-width="1.6"  />
+<text x="268" y="54" text-anchor="end" font-size="12" fill="#111" font-weight="bold">S1</text>
+<rect x="280" y="46" width="120" height="28" rx="3" fill="#e9f3e1" stroke="#111" stroke-width="1.6"/>
+<text x="340" y="65" text-anchor="middle" font-size="12" fill="#111">扫描链 1</text>
+<text x="412" y="54" text-anchor="start" font-size="12" fill="#111" font-weight="bold">R1</text>
+<text x="268" y="114" text-anchor="end" font-size="12" fill="#111" font-weight="bold">S2</text>
+<rect x="280" y="106" width="120" height="28" rx="3" fill="#e9f3e1" stroke="#111" stroke-width="1.6"/>
+<text x="340" y="125" text-anchor="middle" font-size="12" fill="#111">扫描链 2</text>
+<text x="412" y="114" text-anchor="start" font-size="12" fill="#111" font-weight="bold">R2</text>
+<text x="268" y="174" text-anchor="end" font-size="12" fill="#111" font-weight="bold">S3</text>
+<rect x="280" y="166" width="120" height="28" rx="3" fill="#e9f3e1" stroke="#111" stroke-width="1.6"/>
+<text x="340" y="185" text-anchor="middle" font-size="12" fill="#111">扫描链 3</text>
+<text x="412" y="174" text-anchor="start" font-size="12" fill="#111" font-weight="bold">R3</text>
+<text x="268" y="234" text-anchor="end" font-size="12" fill="#111" font-weight="bold">S4</text>
+<rect x="280" y="226" width="120" height="28" rx="3" fill="#e9f3e1" stroke="#111" stroke-width="1.6"/>
+<text x="340" y="245" text-anchor="middle" font-size="12" fill="#111">扫描链 4</text>
+<text x="412" y="234" text-anchor="start" font-size="12" fill="#111" font-weight="bold">R4</text>
+<polyline points="400,60 480,60 480,79 519,79" fill="none" stroke="#111" stroke-width="1.6"  />
+<polyline points="400,120 500,120" fill="none" stroke="#111" stroke-width="1.6"  />
+<circle cx="500" cy="120" r="3.5" fill="#111"/>
+<polyline points="500,120 500,101 519,101" fill="none" stroke="#111" stroke-width="1.6"  />
+<polyline points="500,120 500,195.5 519,195.5" fill="none" stroke="#111" stroke-width="1.6"  />
+<polyline points="400,180 470,180 470,210 519,210" fill="none" stroke="#111" stroke-width="1.6"  />
+<polyline points="400,240 480,240 480,224.5 519,224.5" fill="none" stroke="#111" stroke-width="1.6"  />
+<path d="M520,68.0h12q30,2 44,22.0q-14,20.0 -44,22.0h-12q14,-22.0 0,-44z" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<path d="M513,68.0q14,22.0 0,44" fill="none" stroke="#111" stroke-width="1.6"/>
+<path d="M520,181.0h12q30,2 44,29.0q-14,27.0 -44,29.0h-12q14,-29.0 0,-58z" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<path d="M513,181.0q14,29.0 0,58" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="576,90 640,90" fill="none" stroke="#111" stroke-width="1.6"  marker-end="url(#m)"/>
+<polyline points="576,210 640,210" fill="none" stroke="#111" stroke-width="1.6"  marker-end="url(#m)"/>
+<text x="646" y="95" text-anchor="start" font-size="15" fill="#111" font-weight="bold" font-style="italic">Y₁</text>
+<text x="646" y="215" text-anchor="start" font-size="15" fill="#111" font-weight="bold" font-style="italic">Y₂</text>
+<text x="150" y="290" text-anchor="start" font-size="12" fill="#555">激励解压缩</text>
+<text x="520" y="290" text-anchor="start" font-size="12" fill="#555">响应压缩</text></svg>

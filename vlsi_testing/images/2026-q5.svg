@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 215" width="700" height="215" font-family="Helvetica,Arial,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif"><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#111"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><circle cx="90" cy="110" r="11" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<polyline points="79,110 101,110" fill="none" stroke="#111" stroke-width="1.6"  />
+<polyline points="90,99 90,121" fill="none" stroke="#111" stroke-width="1.6"  />
+<polyline points="101,110 140,110" fill="none" stroke="#111" stroke-width="1.6"  marker-end="url(#m)"/>
+<rect x="140" y="90" width="70" height="40" rx="0" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<text x="175" y="116" text-anchor="middle" font-size="15" fill="#111" font-style="italic">Q₀</text>
+<rect x="270" y="90" width="70" height="40" rx="0" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<text x="305" y="116" text-anchor="middle" font-size="15" fill="#111" font-style="italic">Q₁</text>
+<rect x="400" y="90" width="70" height="40" rx="0" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<text x="435" y="116" text-anchor="middle" font-size="15" fill="#111" font-style="italic">Q₂</text>
+<rect x="530" y="90" width="70" height="40" rx="0" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<text x="565" y="116" text-anchor="middle" font-size="15" fill="#111" font-style="italic">Q₃</text>
+<polyline points="210,110 270,110" fill="none" stroke="#111" stroke-width="1.6"  marker-end="url(#m)"/>
+<polyline points="340,110 400,110" fill="none" stroke="#111" stroke-width="1.6"  marker-end="url(#m)"/>
+<polyline points="470,110 530,110" fill="none" stroke="#111" stroke-width="1.6"  marker-end="url(#m)"/>
+<polyline points="600,110 640,110 640,40 90,40 90,99" fill="none" stroke="#111" stroke-width="1.6"  marker-end="url(#m)"/>
+<circle cx="640" cy="110" r="3.5" fill="#111"/>
+<circle cx="500" cy="110" r="3.5" fill="#111"/>
+<polyline points="500,110 500,170 90,170 90,121" fill="none" stroke="#111" stroke-width="1.6"  marker-end="url(#m)"/>
+<text x="20" y="205" text-anchor="start" font-size="12" fill="#555">每个时钟：Q₁⁺ = Q₀，Q₂⁺ = Q₁，Q₃⁺ = Q₂，Q₀⁺ = Q₂ ⊕ Q₃</text></svg>

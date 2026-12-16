@@ -17,6 +17,7 @@ All materials in this repository were collected and organized by ourselves. Curr
 *   **Machine Learning (机器学习)**: Final exam questions, covering regression, SVM, and regularization (Jan 2026).
 -   **Natural Language Processing (自然语言处理)**: Final exam questions (June 2026).
 -   **Assembly Language (汇编语言)**: Final exam questions (June 2026).
+-   **VLSI Testing (VLSI测试与可测试性设计)**: Final exam questions, covering fault simulation, SCOAP, scan design rules, LFSR, test compression, March algorithms and logic diagnosis (Dec 2026).
 
 
 ## Disclaimer

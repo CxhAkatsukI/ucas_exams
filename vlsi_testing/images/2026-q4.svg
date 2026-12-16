@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" font-family="Helvetica,Arial,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif"><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#111"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><text x="30" y="85" text-anchor="start" font-size="15" fill="#111" font-weight="bold" font-style="italic">a</text>
+<polyline points="40,80 120,80" fill="none" stroke="#111" stroke-width="1.6"  />
+<rect x="120" y="60" width="90" height="100" rx="0" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<text x="128" y="84" text-anchor="start" font-size="14" fill="#111">D</text>
+<text x="202" y="84" text-anchor="end" font-size="14" fill="#111">Q</text>
+<polyline points="120,130 132,138 120,146" fill="none" stroke="#111" stroke-width="1.6"  />
+<text x="165" y="120" text-anchor="middle" font-size="14" fill="#111" font-weight="bold">FFA</text>
+<text x="30" y="150" text-anchor="start" font-size="14" fill="#111" font-weight="bold">CLK</text>
+<polyline points="62,146 120,146" fill="none" stroke="#111" stroke-width="1.6"  />
+<text x="30" y="175" text-anchor="start" font-size="12" fill="#555">（由 ATE 控制）</text>
+<polyline points="210,80 290,80 290,146 380,146" fill="none" stroke="#111" stroke-width="1.6"  />
+<text x="240" y="72" text-anchor="start" font-size="13" fill="#111" font-weight="bold">QA</text>
+<text x="320" y="85" text-anchor="start" font-size="15" fill="#111" font-weight="bold" font-style="italic">b</text>
+<polyline points="330,80 380,80" fill="none" stroke="#111" stroke-width="1.6"  />
+<rect x="380" y="60" width="90" height="100" rx="0" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<text x="388" y="84" text-anchor="start" font-size="14" fill="#111">D</text>
+<text x="462" y="84" text-anchor="end" font-size="14" fill="#111">Q</text>
+<polyline points="380,130 392,138 380,146" fill="none" stroke="#111" stroke-width="1.6"  />
+<text x="425" y="120" text-anchor="middle" font-size="14" fill="#111" font-weight="bold">FFB</text>
+<text x="425" y="154" text-anchor="middle" font-size="12" fill="#111">RN</text>
+<circle cx="425" cy="164.5" r="4.5" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<polyline points="470,80 560,80" fill="none" stroke="#111" stroke-width="1.6"  marker-end="url(#m)"/>
+<text x="566" y="85" text-anchor="start" font-size="14" fill="#111" font-weight="bold">QB</text>
+<polyline points="425,165 425,215" fill="none" stroke="#111" stroke-width="1.6"  />
+<text x="435" y="225" text-anchor="start" font-size="12" fill="#555">异步复位信号，由内部逻辑产生</text></svg>
