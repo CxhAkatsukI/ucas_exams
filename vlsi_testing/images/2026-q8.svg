@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" width="780" height="400" font-family="Helvetica,Arial,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif"><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#111"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><text x="32" y="45" text-anchor="end" font-size="15" fill="#111" font-weight="bold">1</text>
+<text x="32" y="94" text-anchor="end" font-size="15" fill="#111" font-weight="bold">2</text>
+<text x="32" y="195" text-anchor="end" font-size="15" fill="#111" font-weight="bold">3</text>
+<text x="32" y="265" text-anchor="end" font-size="15" fill="#111" font-weight="bold">4</text>
+<text x="32" y="287" text-anchor="end" font-size="15" fill="#111" font-weight="bold">5</text>
+<text x="32" y="346" text-anchor="end" font-size="15" fill="#111" font-weight="bold">6</text>
+<polyline points="40,40 560,40" fill="none" stroke="#111" stroke-width="1.6"  />
+<polyline points="40,89 420,89" fill="none" stroke="#111" stroke-width="1.6"  />
+<circle cx="110" cy="89" r="3.5" fill="#111"/>
+<polyline points="110,89 110,168 200,168" fill="none" stroke="#111" stroke-width="1.6"  />
+<polyline points="40,190 200,190" fill="none" stroke="#111" stroke-width="1.6"  />
+<polyline points="40,260 200,260" fill="none" stroke="#111" stroke-width="1.6"  />
+<polyline points="40,282 200,282" fill="none" stroke="#111" stroke-width="1.6"  />
+<polyline points="40,341 480,341" fill="none" stroke="#111" stroke-width="1.6"  />
+<path d="M200,157.0h25a22.0,22.0 0 0 1 0,44h-25z" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<circle cx="251.5" cy="179" r="4.5" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<path d="M200,249.0h12q30,2 44,22.0q-14,20.0 -44,22.0h-12q14,-22.0 0,-44z" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<circle cx="260.5" cy="271" r="4.5" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<polyline points="256,179 290,179 290,214 320,214" fill="none" stroke="#111" stroke-width="1.6"  />
+<polyline points="265,271 295,271 295,236 320,236" fill="none" stroke="#111" stroke-width="1.6"  />
+<path d="M320,203.0h25a22.0,22.0 0 0 1 0,44h-25z" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<polyline points="367,225 390,225" fill="none" stroke="#111" stroke-width="1.6"  />
+<circle cx="390" cy="225" r="3.5" fill="#111"/>
+<polyline points="390,225 390,111 420,111" fill="none" stroke="#111" stroke-width="1.6"  />
+<polyline points="390,225 390,319 480,319" fill="none" stroke="#111" stroke-width="1.6"  />
+<path d="M420,78.0h12q30,2 44,22.0q-14,20.0 -44,22.0h-12q14,-22.0 0,-44z" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<path d="M480,308.0h25a22.0,22.0 0 0 1 0,44h-25z" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<polyline points="476,100 500,100" fill="none" stroke="#111" stroke-width="1.6"  />
+<circle cx="500" cy="100" r="3.5" fill="#111"/>
+<polyline points="500,100 500,62 560,62" fill="none" stroke="#111" stroke-width="1.6"  />
+<polyline points="500,100 500,239 600,239" fill="none" stroke="#111" stroke-width="1.6"  />
+<polyline points="527,330 570,330 570,261 600,261" fill="none" stroke="#111" stroke-width="1.6"  />
+<path d="M560,29.0h12q30,2 44,22.0q-14,20.0 -44,22.0h-12q14,-22.0 0,-44z" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<circle cx="620.5" cy="51" r="4.5" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<path d="M600,228.0h25a22.0,22.0 0 0 1 0,44h-25z" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<polyline points="625,51 740,51" fill="none" stroke="#111" stroke-width="1.6"  marker-end="url(#m)"/>
+<polyline points="647,250 740,250" fill="none" stroke="#111" stroke-width="1.6"  marker-end="url(#m)"/>
+<text x="300" y="84" text-anchor="start" font-size="13" fill="#0a50a0" font-weight="bold">7</text>
+<text x="116" y="160" text-anchor="start" font-size="13" fill="#0a50a0" font-weight="bold">8</text>
+<text x="268" y="172" text-anchor="start" font-size="13" fill="#0a50a0" font-weight="bold">9</text>
+<text x="268" y="264" text-anchor="start" font-size="13" fill="#0a50a0" font-weight="bold">10</text>
+<text x="372" y="218" text-anchor="start" font-size="13" fill="#0a50a0" font-weight="bold">11</text>
+<text x="396" y="150" text-anchor="start" font-size="13" fill="#0a50a0" font-weight="bold">12</text>
+<text x="396" y="300" text-anchor="start" font-size="13" fill="#0a50a0" font-weight="bold">13</text>
+<text x="480" y="92" text-anchor="start" font-size="13" fill="#0a50a0" font-weight="bold">14</text>
+<text x="540" y="323" text-anchor="start" font-size="13" fill="#0a50a0" font-weight="bold">15</text>
+<text x="506" y="78" text-anchor="start" font-size="13" fill="#0a50a0" font-weight="bold">16</text>
+<text x="506" y="200" text-anchor="start" font-size="13" fill="#0a50a0" font-weight="bold">17</text>
+<text x="700" y="45" text-anchor="start" font-size="13" fill="#0a50a0" font-weight="bold">18</text>
+<text x="700" y="244" text-anchor="start" font-size="13" fill="#0a50a0" font-weight="bold">19</text></svg>

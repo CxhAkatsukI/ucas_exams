@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 250" width="600" height="250" font-family="Helvetica,Arial,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif"><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#111"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><text x="32" y="45" text-anchor="end" font-size="15" fill="#111" font-weight="bold" font-style="italic">c</text>
+<text x="32" y="115" text-anchor="end" font-size="15" fill="#111" font-weight="bold" font-style="italic">a</text>
+<text x="32" y="137" text-anchor="end" font-size="15" fill="#111" font-weight="bold" font-style="italic">b</text>
+<text x="32" y="216" text-anchor="end" font-size="15" fill="#111" font-weight="bold" font-style="italic">d</text>
+<polyline points="40,40 200,40" fill="none" stroke="#111" stroke-width="1.6"  />
+<polyline points="40,110 200,110" fill="none" stroke="#111" stroke-width="1.6"  />
+<polyline points="40,132 200,132" fill="none" stroke="#111" stroke-width="1.6"  />
+<polyline points="40,211 360,211" fill="none" stroke="#111" stroke-width="1.6"  />
+<path d="M200,26L228,40L200,54z" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<circle cx="232.5" cy="40" r="4.5" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<path d="M200,99.0h25a22.0,22.0 0 0 1 0,44h-25z" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<polyline points="237,40 320,40 320,49 360,49" fill="none" stroke="#111" stroke-width="1.6"  />
+<polyline points="247,121 290,121" fill="none" stroke="#111" stroke-width="1.6"  />
+<circle cx="290" cy="121" r="3.5" fill="#111"/>
+<polyline points="290,121 290,71 360,71" fill="none" stroke="#111" stroke-width="1.6"  />
+<polyline points="290,121 290,189 360,189" fill="none" stroke="#111" stroke-width="1.6"  />
+<path d="M360,38.0h12q30,2 44,22.0q-14,20.0 -44,22.0h-12q14,-22.0 0,-44z" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<path d="M360,178.0h12q30,2 44,22.0q-14,20.0 -44,22.0h-12q14,-22.0 0,-44z" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<circle cx="420.5" cy="200" r="4.5" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<polyline points="416,60 450,60 450,119 500,119" fill="none" stroke="#111" stroke-width="1.6"  />
+<polyline points="425,200 460,200 460,141 500,141" fill="none" stroke="#111" stroke-width="1.6"  />
+<path d="M500,108.0h12q30,2 44,22.0q-14,20.0 -44,22.0h-12q14,-22.0 0,-44z" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<polyline points="556,130 580,130" fill="none" stroke="#111" stroke-width="1.6"  marker-end="url(#m)"/>
+<text x="586" y="135" text-anchor="start" font-size="15" fill="#111" font-weight="bold" font-style="italic">z</text>
+<text x="268" y="33" text-anchor="start" font-size="13" fill="#111" font-style="italic">q</text>
+<text x="262" y="114" text-anchor="start" font-size="13" fill="#111" font-style="italic">p</text>
+<text x="296" y="66" text-anchor="start" font-size="13" fill="#111" font-style="italic">p₁</text>
+<text x="296" y="184" text-anchor="start" font-size="13" fill="#111" font-style="italic">p₂</text>
+<text x="422" y="53" text-anchor="start" font-size="13" fill="#111" font-style="italic">r</text>
+<text x="432" y="193" text-anchor="start" font-size="13" fill="#111" font-style="italic">s</text></svg>
