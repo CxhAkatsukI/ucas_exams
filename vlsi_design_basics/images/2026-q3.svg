@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 470" width="500" height="470" font-family="Helvetica,Arial,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif"><rect width="100%" height="100%" fill="#fff"/>
+<polyline points="254,30 286,30" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="270" y="22" text-anchor="middle" font-size="15" fill="#111" font-weight="bold" font-style="italic">V<tspan dy="4" font-size="11">DD</tspan></text>
+<polyline points="270,30 270,54" fill="none" stroke="#111" stroke-width="1.6"/>
+<rect x="200" y="54" width="140" height="56" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<text x="270" y="88" text-anchor="middle" font-size="17" fill="#111" font-weight="bold">PUN</text>
+<polyline points="270,110 270,146" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="110,146 430,146" fill="none" stroke="#111" stroke-width="1.6"/>
+<circle cx="270" cy="146" r="3.2" fill="#111"/>
+<text x="438" y="151" text-anchor="start" font-size="15" fill="#111" font-weight="bold" font-style="italic">Out</text>
+<polyline points="110,146 110,167 98,167" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="98,195 110,195 110,216" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="98,162 98,200" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="92,167 92,195" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="92,181 72,181" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="63" y="186.0" text-anchor="middle" font-size="15" fill="#111" font-weight="bold" font-style="italic">G</text>
+<polyline points="98,216 122,216" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="103,221 117,221" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="107,226 113,226" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="270,146 270,167 258,167" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="258,195 270,195 270,216" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="258,162 258,200" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="252,167 252,195" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="252,181 232,181" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="223" y="186.0" text-anchor="middle" font-size="15" fill="#111" font-weight="bold" font-style="italic">F</text>
+<polyline points="200,216 350,216" fill="none" stroke="#111" stroke-width="1.6"/>
+<circle cx="270" cy="216" r="3.2" fill="#111"/>
+<polyline points="200,216 200,234.5 188,234.5" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="188,262.5 200,262.5 200,281" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="188,229.5 188,267.5" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="182,234.5 182,262.5" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="182,248.5 162,248.5" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="153" y="253.5" text-anchor="middle" font-size="15" fill="#111" font-weight="bold" font-style="italic">A</text>
+<polyline points="200,281 200,299.5 188,299.5" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="188,327.5 200,327.5 200,346" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="188,294.5 188,332.5" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="182,299.5 182,327.5" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="182,313.5 162,313.5" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="153" y="318.5" text-anchor="middle" font-size="15" fill="#111" font-weight="bold" font-style="italic">B</text>
+<polyline points="188,346 212,346" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="193,351 207,351" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="197,356 203,356" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="350,216 350,234.5 338,234.5" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="338,262.5 350,262.5 350,281" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="338,229.5 338,267.5" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="332,234.5 332,262.5" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="332,248.5 312,248.5" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="303" y="253.5" text-anchor="middle" font-size="15" fill="#111" font-weight="bold" font-style="italic">C</text>
+<polyline points="350,281 350,299.5 338,299.5" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="338,327.5 350,327.5 350,346" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="338,294.5 338,332.5" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="332,299.5 332,327.5" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="332,313.5 312,313.5" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="303" y="318.5" text-anchor="middle" font-size="15" fill="#111" font-weight="bold" font-style="italic">D</text>
+<polyline points="350,346 350,364.5 338,364.5" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="338,392.5 350,392.5 350,411" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="338,359.5 338,397.5" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="332,364.5 332,392.5" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="332,378.5 312,378.5" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="303" y="383.5" text-anchor="middle" font-size="15" fill="#111" font-weight="bold" font-style="italic">E</text>
+<polyline points="338,411 362,411" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="343,416 357,416" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="347,421 353,421" fill="none" stroke="#111" stroke-width="1.6"/>
+</svg>
