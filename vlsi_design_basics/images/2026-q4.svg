@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 240" width="660" height="240" font-family="Helvetica,Arial,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif"><rect width="100%" height="100%" fill="#fff"/>
+<polyline points="50,74 100,74" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="42" y="79" text-anchor="end" font-size="15" fill="#111" font-weight="bold" font-style="italic">In</text>
+<rect x="100" y="50" width="80" height="100" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<text x="109" y="79" text-anchor="start" font-size="14" fill="#111" font-weight="normal">D</text>
+<text x="171" y="79" text-anchor="end" font-size="14" fill="#111" font-weight="normal">Q</text>
+<text x="140" y="110" text-anchor="middle" font-size="15" fill="#111" font-weight="bold">R1</text>
+<polyline points="130,150 140,138 150,150" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="140,150 140,205" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="180,74 255,74" fill="none" stroke="#111" stroke-width="1.6"/>
+<rect x="255" y="44" width="140" height="60" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<text x="325" y="79" text-anchor="middle" font-size="15" fill="#111" font-weight="bold">组合逻辑</text>
+<polyline points="395,74 470,74" fill="none" stroke="#111" stroke-width="1.6"/>
+<rect x="470" y="50" width="80" height="100" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<text x="479" y="79" text-anchor="start" font-size="14" fill="#111" font-weight="normal">D</text>
+<text x="541" y="79" text-anchor="end" font-size="14" fill="#111" font-weight="normal">Q</text>
+<text x="510" y="110" text-anchor="middle" font-size="15" fill="#111" font-weight="bold">R2</text>
+<polyline points="500,150 510,138 520,150" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="510,150 510,205" fill="none" stroke="#111" stroke-width="1.6"/>
+<polyline points="550,74 600,74" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="607" y="79" text-anchor="start" font-size="15" fill="#111" font-weight="bold" font-style="italic">Out</text>
+<polyline points="60,205 510,205" fill="none" stroke="#111" stroke-width="1.6"/>
+<circle cx="140" cy="205" r="3.2" fill="#111"/>
+<text x="52" y="210" text-anchor="end" font-size="14" fill="#111" font-weight="bold">CLK</text>
+<text x="150" y="180" text-anchor="start" font-size="16" fill="#111" font-weight="bold" font-style="italic">t<tspan dy="4" font-size="11">1</tspan></text>
+<text x="520" y="180" text-anchor="start" font-size="16" fill="#111" font-weight="bold" font-style="italic">t<tspan dy="4" font-size="11">2</tspan></text>
+</svg>
